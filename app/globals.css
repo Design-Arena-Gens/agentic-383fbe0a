@@ -1,0 +1,26 @@
+:root{--bg:#0b1020;--card:#0f1730;--muted:#9fb0d0;--text:#eaf1ff;--accent:#ffd166;--accent-2:#6ec6ff;--danger:#ff6b6b;}
+*{box-sizing:border-box}
+html,body{height:100%}
+body{margin:0;background:radial-gradient(1200px 600px at 100% -10%,rgba(110,198,255,.15),transparent),radial-gradient(800px 400px at -10% 100%,rgba(255,209,102,.12),transparent),var(--bg);color:var(--text);font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,Cantarell,"Noto Sans","Helvetica Neue",Arial,"Apple Color Emoji","Segoe UI Emoji"}
+main.container{display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;min-height:100dvh;padding:4rem 5vw;align-items:center}
+.card{background:linear-gradient(180deg,rgba(255,255,255,.04),rgba(255,255,255,.02));border:1px solid rgba(255,255,255,.08);border-radius:20px;padding:2rem;backdrop-filter:blur(8px);box-shadow:0 10px 30px rgba(0,0,0,.3)}
+.brand{display:flex;flex-direction:column;align-items:center;text-align:center;margin-bottom:1.25rem}
+.logo{width:64px;height:64px;filter:drop-shadow(0 4px 10px rgba(255,209,102,.25))}
+.brand h1{margin:.5rem 0 0;font-size:1.6rem;letter-spacing:.4px}
+.subtitle{margin:.25rem 0 0;color:var(--muted);font-size:.95rem}
+.form{display:grid;gap:1rem;margin-top:1rem}
+label{display:grid;gap:.5rem}
+label span{font-size:.9rem;color:var(--muted)}
+input{padding:.9rem 1rem;border-radius:12px;border:1px solid rgba(255,255,255,.12);background:rgba(10,16,32,.6);color:var(--text);outline:none;transition:border .2s, box-shadow .2s}
+input:focus{border-color:var(--accent-2);box-shadow:0 0 0 4px rgba(110,198,255,.15)}
+button.submit{margin-top:.5rem;padding:.9rem 1rem;border-radius:12px;background:linear-gradient(90deg,var(--accent),#ffb703);color:#1a1400;border:none;font-weight:700;cursor:pointer;transition:transform .06s ease-in, box-shadow .2s}
+button.submit:disabled{opacity:.6;cursor:not-allowed}
+button.submit:active{transform:translateY(1px)}
+.success{margin-top:1rem;color:#0be6a5}
+.error{margin-top:1rem;color:var(--danger)}
+.help{margin-top:1.25rem;color:var(--muted);font-size:.9rem;text-align:center}
+.hero{position:relative;height:100%;display:flex;align-items:center;justify-content:center}
+.hero-inner{max-width:520px;text-align:center}
+.hero h2{font-size:2rem;margin:0 0 .5rem}
+.hero p{margin:0;color:var(--muted)}
+@media (max-width: 900px){main.container{grid-template-columns:1fr} .hero{order:-1;margin-bottom:1.5rem}}
